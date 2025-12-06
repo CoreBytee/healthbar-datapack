@@ -1,0 +1,7 @@
+{
+  "pack": {
+    "description": "Shows how much health someone has below their name",
+    "min_format": 88,
+    "max_format": 88
+  }
+}
